@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@theme{--color-paper:#f8f7f4;--color-navy:#10254a;--color-blue:#2457a6;--color-line:#dcdfe5;--color-ok:#17683f;--color-bad:#a8262b;--color-warn:#865500;
+--font-sans:"Figtree",system-ui,sans-serif;--font-display:"Bricolage Grotesque",system-ui,sans-serif;--font-mono:"JetBrains Mono",ui-monospace,monospace}
+body{@apply bg-paper text-navy font-sans antialiased}
+:focus-visible{outline:2px solid var(--color-blue);outline-offset:2px}
